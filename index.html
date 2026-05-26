@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Парикмахер-универсал — запись онлайн</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --card: #17171d;
+      --text: #f3f3f6;
+      --muted: #b9b9c7;
+      --accent: #ff4f87;
+      --accent-2: #ff8f5a;
+      --ok: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, #0d0d11 0%, #171722 40%, #11131b 100%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container { width: min(1080px, 92%); margin: 0 auto; }
+    section { padding: 68px 0; }
+    h1, h2, h3 { line-height: 1.2; margin: 0 0 16px; }
+    h1 { font-size: clamp(2rem, 4vw, 3.25rem); }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+    h3 { font-size: 1.25rem; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .hero {
+      padding: 90px 0 70px;
+      background: radial-gradient(circle at top right, rgba(255,79,135,.25), transparent 50%),
+                  radial-gradient(circle at left 30%, rgba(255,143,90,.2), transparent 45%);
+    }
+    .pill { display: inline-block; background: rgba(255,255,255,.08); padding: 8px 14px; border-radius: 999px; margin-bottom: 18px; }
+    .lead { font-size: 1.1rem; max-width: 850px; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      padding: 14px 24px;
+      border-radius: 14px;
+      font-weight: 700;
+      transition: transform .2s ease, opacity .2s ease;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: .95; }
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+    .btn.secondary { background: rgba(255,255,255,.12); }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-top: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    li { margin: 8px 0; }
+    .steps { counter-reset: s; padding-left: 0; }
+    .steps li {
+      list-style: none;
+      position: relative;
+      padding-left: 42px;
+      margin-bottom: 14px;
+    }
+    .steps li::before {
+      counter-increment: s;
+      content: counter(s);
+      position: absolute;
+      left: 0; top: 0;
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: rgba(34,197,94,.18);
+      border: 1px solid rgba(34,197,94,.45);
+      color: #cffee0;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+    }
+    form {
+      margin-top: 18px;
+      display: grid;
+      gap: 12px;
+      max-width: 560px;
+    }
+    input, select {
+      background: #0e0f14;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 12px;
+      color: var(--text);
+      padding: 12px;
+      font-size: 1rem;
+      width: 100%;
+    }
+    footer {
+      padding: 28px 0 40px;
+      color: #9ea0ad;
+      font-size: .92rem;
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <span class="pill">20 лет профессионального опыта</span>
+      <h1>Идеальная стрижка и красивый цвет волос от мастера с 20-летним опытом</h1>
+      <p class="lead">Женские и мужские стрижки, окрашивание, химическая завивка и подбор образа, который подчеркивает вашу индивидуальность.</p>
+      <p>Если вы хотите выглядеть ухоженно, современно и стильно, вы попали по адресу. Мастер-универсал с 20-летним опытом работы поможет подобрать именно тот образ, который подходит вам по возрасту, типу внешности, структуре волос и вашему настроению.</p>
+      <p>Здесь вас ждет не просто парикмахерская услуга, а внимательный подход, комфортная атмосфера и результат, который хочется носить каждый день.</p>
+      <div class="btn-row">
+        <a class="btn" href="#booking">Записаться на прием</a>
+        <a class="btn secondary" href="tel:+70000000000">Позвонить мастеру</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>О мастере</h2>
+      <p><strong>[Имя мастера]</strong> — опытный парикмахер-универсал, которому доверяют женщины и мужчины от 18 до 75 лет.</p>
+      <p>За 20 лет работы сформировался главный профессиональный принцип: каждая стрижка, каждое окрашивание и каждая завивка должны быть не только красивыми, но и гармоничными именно для вас.</p>
+      <p>Мастер умеет чувствовать пожелания клиента, видеть особенности внешности и предлагать решения, которые действительно украшают. Это тот случай, когда с вами работают не формально, а с душой, вниманием и профессиональным вкусом.</p>
+      <ul>
+        <li>большой опыт и уверенная техника;</li>
+        <li>индивидуальный подход;</li>
+        <li>умение подобрать образ под возраст и стиль;</li>
+        <li>аккуратность и бережное отношение к волосам;</li>
+        <li>современный взгляд на моду и красоту;</li>
+        <li>теплое и доброжелательное общение.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Услуги</h2>
+      <div class="card-grid">
+        <article class="card"><h3>Женские стрижки</h3><p>Стрижки, которые подчеркивают достоинства, освежают образ и легко укладываются в повседневной жизни.</p></article>
+        <article class="card"><h3>Мужские стрижки</h3><p>Стильные, аккуратные и практичные решения для мужчин любого возраста.</p></article>
+        <article class="card"><h3>Окрашивание волос</h3><p>Современные техники и подбор оттенка, который делает образ ярче и свежее.</p></article>
+        <article class="card"><h3>Химическая завивка</h3><p>Красивый объем, текстура и легкость укладки с учетом состояния волос.</p></article>
+        <article class="card"><h3>Подбор образа</h3><p>Помощь в выборе нового стиля под тип внешности и ваш образ жизни.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Почему выбирают именно сюда</h2>
+      <ul>
+        <li>20 лет опыта в профессии.</li>
+        <li>Работа с женщинами и мужчинами.</li>
+        <li>Клиенты разного возраста — от 18 до 75 лет.</li>
+        <li>Современные техники стрижки и окрашивания.</li>
+        <li>Результат, который выглядит ухоженно, стильно и естественно.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Как проходит запись и прием</h2>
+      <ol class="steps">
+        <li>Вы оставляете заявку и выбираете услугу.</li>
+        <li>Мастер связывается с вами для подтверждения времени.</li>
+        <li>На приеме вы получаете консультацию и качественное выполнение работы.</li>
+      </ol>
+      <p>Все происходит спокойно, комфортно и без спешки.</p>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="container">
+      <h2>Запись на прием</h2>
+      <p><strong>Адрес приема клиентов:</strong> [Укажите адрес]. Прием ведется по предварительной записи.</p>
+      <form action="#" method="post" onsubmit="event.preventDefault(); alert('Спасибо! Ваша заявка отправлена. Мастер скоро с вами свяжется.');">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="tel" name="phone" placeholder="Номер телефона" required>
+        <select name="service" required>
+          <option value="" disabled selected>Выберите услугу</option>
+          <option>Стрижка</option>
+          <option>Покраска</option>
+          <option>Химическая завивка</option>
+        </select>
+        <button class="btn" type="submit">Записаться сейчас</button>
+      </form>
+      <div class="btn-row">
+        <a class="btn" href="https://wa.me/70000000000" target="_blank" rel="noopener">Оставить заявку в WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© 2026 [Имя мастера]. Все права защищены.</div>
+  </footer>
+</body>
+</html>
